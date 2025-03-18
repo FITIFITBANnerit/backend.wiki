@@ -1,9 +1,11 @@
-backend wiki
+# BANner it! backend wiki
 
-## 📌 github flow
+---
 
-## 📌코드 스타일 컨벤션 
+## 1. github flow
 
-## 📌 JAVA 코딩  컨벤션 &네이밍 규칙
+## 2. 코드 스타일 컨벤션 
 
-## 📌 Git 커밋 메시지 규칙
+## 3. JAVA 코딩  컨벤션 &네이밍 규칙
+
+## 4. Git 커밋 메시지 규칙
