@@ -1,3 +1,5 @@
+# BANner it! Backend Wiki 🚀
+
 ## 1. 협업 방식
 
 ✅ [GitHub Flow](https://github.com/FITIFITBANnerit/backend/wiki/%F0%9F%93%8C-GitHub-Flow) 를 기반으로 협업합니다.
